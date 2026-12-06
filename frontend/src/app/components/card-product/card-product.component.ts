@@ -3,6 +3,7 @@ import { ProductService } from '../../services/product.service';
 import { Produto } from './../../models/produto.model';
 
 @Component({
+  standalone: false,
   selector: 'app-card-product',
   templateUrl: './card-product.component.html',
   styleUrls: ['./card-product.component.css']

@@ -6,6 +6,7 @@ import {Pedido} from '../../models/pedido.model'
 
 
 @Component({
+  standalone: false,
   selector: 'app-card-form',
   templateUrl: './card-form.component.html',
   styleUrls: ['./card-form.component.css']
