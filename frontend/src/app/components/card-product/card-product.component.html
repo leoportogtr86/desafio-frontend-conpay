@@ -1,58 +1,47 @@
 <form class="form red">
 
-    <mat-form-field>
-        <mat-label>Buscar Produto</mat-label>
-        <input matInput placeholder="buscar produto..." (input)="buscar($event)" />
-    </mat-form-field>
-    <span>
-        <a>
-            <i class="material-icons">search</i>
-        </a>
-    </span>
+  <mat-form-field>
+    <mat-label>Buscar Produto</mat-label>
+    <input matInput placeholder="buscar produto..." (input)="buscar($event)" />
+  </mat-form-field>
+  <span>
+    <a>
+      <i class="material-icons">search</i>
+    </a>
+  </span>
 
 
 </form>
 <ul>
-    <li *ngFor="let produto of produtos">
-        <div class="card">
-
-
-            <img [src]="produto.image" alt="">
-
-
-            <div class="card-body">
-
-                <h2 class="card-title">{{produto.name}}</h2>
-                <h5 class="card-subtitle">{{produto.details}}</h5>
-
-            </div>
-
-            <div class="carrinho-actions">
-
-                <p>Remover</p>
-                <p>Adicionar ao carrinho</p>
-
-            </div>
-
-
-
-
-            <div class="price">
-                <span>
-                    <a>
-                        R$ {{produto.price}}
-                        <i class="material-icons v-middle ">sell</i>
-                    </a>
-
-                </span>
-            </div>
+  @for (produto of produtos; track produto) {
+    <li>
+      <div class="card">
+        <img [src]="produto.image" alt="">
+        <div class="card-body">
+          <h2 class="card-title">{{produto.name}}</h2>
+          <h5 class="card-subtitle">{{produto.details}}</h5>
         </div>
-
+        <div class="carrinho-actions">
+          <p>Remover</p>
+          <p>Adicionar ao carrinho</p>
+        </div>
+        <div class="price">
+          <span>
+            <a>
+              R$ {{produto.price}}
+              <i class="material-icons v-middle ">sell</i>
+            </a>
+          </span>
+        </div>
+      </div>
     </li>
+  }
 
 </ul>
 
-<div class="nao-encontrado" *ngIf="produtoEncontrado">
+@if (produtoEncontrado) {
+  <div class="nao-encontrado">
     <h1>Oops...Produto Não Encontrado. Tente outra palavra-chave.</h1>
     <img src="/assets/gifs/nao-encontrado.gif" alt="">
-</div>
+  </div>
+}

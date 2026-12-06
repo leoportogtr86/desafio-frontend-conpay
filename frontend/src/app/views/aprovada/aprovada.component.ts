@@ -2,6 +2,7 @@ import { Component, OnInit } from '@angular/core';
 import {Router} from '@angular/router'
 
 @Component({
+  standalone: false,
   selector: 'app-aprovada',
   templateUrl: './aprovada.component.html',
   styleUrls: ['./aprovada.component.css']

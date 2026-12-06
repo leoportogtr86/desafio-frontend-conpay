@@ -1,138 +1,139 @@
 <div class="form form-top">
-    <h2>Dados do Pagador</h2>
+  <h2>Dados do Pagador</h2>
+
+  <mat-form-field class="form-field">
+
+    <mat-label>Nome completo</mat-label>
+    <input class="nome" matInput placeholder="Nome completo" type="text" [value]="nome" #inputNome
+      (input)="atualizaNome(inputNome.value)">
+
+  </mat-form-field>
+
+  <div class="row">
 
     <mat-form-field class="form-field">
 
-        <mat-label>Nome completo</mat-label>
-        <input class="nome" matInput placeholder="Nome completo" type="text" [value]="nome" #inputNome
-            (input)="atualizaNome(inputNome.value)">
+      <mat-label>CPF/CNPJ</mat-label>
+      <input class="cpf" matInput placeholder="CPF/CNPJ" type="text" [value]="cpfCnpj" #inputCpfCnpj
+        (input)="atualizaCpfCnpj(inputCpfCnpj.value)">
 
     </mat-form-field>
 
-    <div class="row">
+    <mat-form-field class="form-field">
 
-        <mat-form-field class="form-field">
+      <mat-label>Data Nascimento</mat-label>
+      <input class="nascimento" matInput placeholder="Data Nascimento" type="date" [value]="dataNascimento"
+        (input)="atualizaDataNascimento(inputDataNascimento.value)" #inputDataNascimento>
 
-            <mat-label>CPF/CNPJ</mat-label>
-            <input class="cpf" matInput placeholder="CPF/CNPJ" type="text" [value]="cpfCnpj" #inputCpfCnpj
-                (input)="atualizaCpfCnpj(inputCpfCnpj.value)">
-
-        </mat-form-field>
-
-        <mat-form-field class="form-field">
-
-            <mat-label>Data Nascimento</mat-label>
-            <input class="nascimento" matInput placeholder="Data Nascimento" type="date" [value]="dataNascimento"
-                (input)="atualizaDataNascimento(inputDataNascimento.value)" #inputDataNascimento>
-
-        </mat-form-field>
+    </mat-form-field>
 
 
-    </div>
+  </div>
 
-    <div class="row">
+  <div class="row">
 
-        <mat-form-field class="form-field">
+    <mat-form-field class="form-field">
 
-            <mat-label>Email</mat-label>
-            <input class="email" matInput placeholder="Email" type="email" [value]="email" #inputEmail
-                (input)="atualizaEmail(inputEmail.value)">
+      <mat-label>Email</mat-label>
+      <input class="email" matInput placeholder="Email" type="email" [value]="email" #inputEmail
+        (input)="atualizaEmail(inputEmail.value)">
 
-        </mat-form-field>
+    </mat-form-field>
 
-        <mat-form-field class="form-field">
+    <mat-form-field class="form-field">
 
-            <mat-label>Telefone</mat-label>
-            <input class="telefone" matInput placeholder="Telefone" type="tel" [value]="telefone" #inputTelefone
-                (input)="atualizaTelefone(inputTelefone.value)">
+      <mat-label>Telefone</mat-label>
+      <input class="telefone" matInput placeholder="Telefone" type="tel" [value]="telefone" #inputTelefone
+        (input)="atualizaTelefone(inputTelefone.value)">
 
-        </mat-form-field>
-
-
-    </div>
+    </mat-form-field>
 
 
-    <div class="row">
+  </div>
 
-        <mat-form-field class="form-field">
 
-            <mat-label>Endereço</mat-label>
-            <input class="endereço" matInput placeholder="Endereço" type="text" [value]="endereco" #inputEndereco
-                (input)="atualizaEndereco(inputEndereco.value)">
+  <div class="row">
 
-        </mat-form-field>
+    <mat-form-field class="form-field">
+
+      <mat-label>Endereço</mat-label>
+      <input class="endereço" matInput placeholder="Endereço" type="text" [value]="endereco" #inputEndereco
+        (input)="atualizaEndereco(inputEndereco.value)">
+
+    </mat-form-field>
 
 
 
-    </div>
+  </div>
 
 </div>
 
 
 
 <div class="form">
-    <h2>Dados do Cartão</h2>
+  <h2>Dados do Cartão</h2>
 
 
 
-    <div class="row">
-
-        <mat-form-field class="form-field">
-
-            <mat-label>Número do cartão</mat-label>
-            <input class="numero-cartao" matInput placeholder="Número do cartão" type="text" [value]="numeroCartao"
-                #inputNumeroCartao (input)="atualizaNumeroCartao(inputNumeroCartao.value)">
-
-        </mat-form-field>
-
-        <mat-form-field class="form-field">
-
-            <mat-label>Validade</mat-label>
-            <input class="validade" matInput placeholder="Validade" type="date" [value]="validadeCartao"
-                #inputValidadeCartao (input)="atualizaValidadeCartao(inputValidadeCartao.value)">
-
-        </mat-form-field>
-
-
-    </div>
-
-    <div class="row">
-
-        <mat-form-field class="form-field">
-
-            <mat-label>Nome impresso no cartão</mat-label>
-            <input class="nome-cartao" matInput placeholder="Nome impresso no cartão" type="text" [value]="nomeCartao"
-                #inputNomeCartao (input)="atualizaNomeCartao(inputNomeCartao.value)">
-
-        </mat-form-field>
-
-        <mat-form-field class="form-field">
-
-            <mat-label>Código de segurança (CVV)</mat-label>
-            <input class="codigo" matInput placeholder="Código de segurança (CVV)" type="text" [value]="codigoSeguranca"
-                #inputCodigoSeguranca (input)="atualizaCodigoSeguranca(inputCodigoSeguranca.value)">
-
-        </mat-form-field>
-
-
-    </div>
+  <div class="row">
 
     <mat-form-field class="form-field">
 
+      <mat-label>Número do cartão</mat-label>
+      <input class="numero-cartao" matInput placeholder="Número do cartão" type="text" [value]="numeroCartao"
+        #inputNumeroCartao (input)="atualizaNumeroCartao(inputNumeroCartao.value)">
 
-        <mat-label>Parcelas</mat-label>
-        <mat-select>
+    </mat-form-field>
 
-            <mat-option *ngFor="let parcela of parcelas" [value]="parcelas">
+    <mat-form-field class="form-field">
 
-                {{ parcela }}
-            </mat-option>
+      <mat-label>Validade</mat-label>
+      <input class="validade" matInput placeholder="Validade" type="date" [value]="validadeCartao"
+        #inputValidadeCartao (input)="atualizaValidadeCartao(inputValidadeCartao.value)">
 
-
-        </mat-select>
-    </mat-form-field><br>
+    </mat-form-field>
 
 
-    <button (click)="confirmarCompra()" type="button" class="enviar">Confirmar Compra</button>
+  </div>
+
+  <div class="row">
+
+    <mat-form-field class="form-field">
+
+      <mat-label>Nome impresso no cartão</mat-label>
+      <input class="nome-cartao" matInput placeholder="Nome impresso no cartão" type="text" [value]="nomeCartao"
+        #inputNomeCartao (input)="atualizaNomeCartao(inputNomeCartao.value)">
+
+    </mat-form-field>
+
+    <mat-form-field class="form-field">
+
+      <mat-label>Código de segurança (CVV)</mat-label>
+      <input class="codigo" matInput placeholder="Código de segurança (CVV)" type="text" [value]="codigoSeguranca"
+        #inputCodigoSeguranca (input)="atualizaCodigoSeguranca(inputCodigoSeguranca.value)">
+
+    </mat-form-field>
+
+
+  </div>
+
+  <mat-form-field class="form-field">
+
+
+    <mat-label>Parcelas</mat-label>
+    <mat-select>
+
+      @for (parcela of parcelas; track parcela) {
+        <mat-option [value]="parcelas">
+          {{ parcela }}
+        </mat-option>
+      }
+
+
+    </mat-select>
+  </mat-form-field><br>
+
+
+  <button (click)="confirmarCompra()" type="button" class="enviar">Confirmar Compra</button>
 
 </div>
